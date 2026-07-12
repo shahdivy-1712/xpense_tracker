@@ -357,8 +357,8 @@
    The "anon public" key is safe to expose in client code — Row Level
    Security policies on the tables are what actually protect the data.
    ================================================================ */
-const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
+const SUPABASE_URL = 'https://vqvkggthutknnjbiynlu.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZxdmtnZ3RodXRrbm5qYml5bmx1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM4NTEzMDksImV4cCI6MjA5OTQyNzMwOX0.iXVzoAKSzH0gwe2Nm1k1f4TZjikVTGNFP4TIfLdq0qk';
 
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 let currentUser = null;
